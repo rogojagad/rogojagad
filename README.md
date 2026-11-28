@@ -1,9 +1,6 @@
 ### Hello There 👋
 ![](https://visitor-badge.laobi.icu/badge?page_id=rogojagad.rogojagad) [![Github](https://img.shields.io/github/followers/rogojagad)](https://github.com/rogojagad)
 
-## :dog: About Me
-- :computer: I’m currently working at [DKatalis](https://dkatalis.co/) as a Software Engineer
-
 ## :blue_book: My Tech Writings:
 + [Conventional Commit: Communicate Your Code Changes to Human and Machine (Easily)](https://medium.com/@rogojagadalit/conventional-commit-communicate-your-code-changes-to-human-and-machine-easily-d9ed7f66bc59)
 + [Embracing The Pain of Your Financial Spending](https://medium.com/@rogojagadalit/embracing-the-pain-of-your-financial-spending-2bbe9bc42f8a)
